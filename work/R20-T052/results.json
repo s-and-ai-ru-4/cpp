@@ -1,0 +1,177 @@
+{
+  "task": "R20-T052",
+  "exercise": "exercises/practice/acronym",
+  "inputs": {
+    "config_json": "exercises/practice/acronym/.meta/config.json",
+    "tests_toml": "exercises/practice/acronym/.meta/tests.toml",
+    "solution_files": [
+      "exercises/practice/acronym/acronym.cpp",
+      "exercises/practice/acronym/acronym.h"
+    ],
+    "test_files": [
+      "exercises/practice/acronym/acronym_test.cpp"
+    ],
+    "example_files": [
+      "exercises/practice/acronym/.meta/example.cpp",
+      "exercises/practice/acronym/.meta/example.h"
+    ],
+    "enabled_cases": [
+      {
+        "uuid": "1e22cceb-c5e4-4562-9afe-aef07ad1eaf4",
+        "description": "basic",
+        "case_name": "basic"
+      },
+      {
+        "uuid": "79ae3889-a5c0-4b01-baf0-232d31180c08",
+        "description": "lowercase words",
+        "case_name": "lowercase_words"
+      },
+      {
+        "uuid": "ec7000a7-3931-4a17-890e-33ca2073a548",
+        "description": "punctuation",
+        "case_name": "punctuation"
+      },
+      {
+        "uuid": "32dd261c-0c92-469a-9c5c-b192e94a63b0",
+        "description": "all caps word",
+        "case_name": "all_caps_word"
+      },
+      {
+        "uuid": "ae2ac9fa-a606-4d05-8244-3bcc4659c1d4",
+        "description": "punctuation without whitespace",
+        "case_name": "punctuation_without_whitespace"
+      },
+      {
+        "uuid": "0e4b1e7c-1a6d-48fb-81a7-bf65eb9e69f9",
+        "description": "very long abbreviation",
+        "case_name": "very_long_abbreviation"
+      },
+      {
+        "uuid": "6a078f49-c68d-4b7b-89af-33a1a98c28cc",
+        "description": "consecutive delimiters",
+        "case_name": "consecutive_delimiters"
+      },
+      {
+        "uuid": "5118b4b1-4572-434c-8d57-5b762e57973e",
+        "description": "apostrophes",
+        "case_name": "apostrophes"
+      },
+      {
+        "uuid": "adc12eab-ec2d-414f-b48c-66a4fc06cdef",
+        "description": "underscore emphasis",
+        "case_name": "underscore_emphasis"
+      }
+    ]
+  },
+  "expected": {
+    "total_test_cases": 9,
+    "test_cases": [
+      "basic",
+      "lowercase_words",
+      "punctuation",
+      "all_caps_word",
+      "punctuation_without_whitespace",
+      "very_long_abbreviation",
+      "consecutive_delimiters",
+      "apostrophes",
+      "underscore_emphasis"
+    ],
+    "anchor_cases": [
+      "basic",
+      "lowercase_words",
+      "punctuation"
+    ],
+    "original_test_sha256": "be0acf6905900194c7f535339fb71a302103c649ff1a373eee773b6733627dec",
+    "learner_stubs_unchanged": true
+  },
+  "actual": {
+    "copy1": {
+      "dotfiles": [
+        ".docs",
+        ".meta"
+      ],
+      "acronym_test_sha256": "be0acf6905900194c7f535339fb71a302103c649ff1a373eee773b6733627dec",
+      "executable": "build/acronym",
+      "compiled_cases": [
+        "basic",
+        "lowercase_words",
+        "punctuation",
+        "all_caps_word",
+        "punctuation_without_whitespace",
+        "very_long_abbreviation",
+        "consecutive_delimiters",
+        "apostrophes",
+        "underscore_emphasis"
+      ],
+      "cases_passed": 9,
+      "assertions_passed": 9,
+      "anchor_results": {
+        "basic": {
+          "returncode": 0,
+          "assertions_passed": 1,
+          "test_cases_passed": 1
+        },
+        "lowercase_words": {
+          "returncode": 0,
+          "assertions_passed": 1,
+          "test_cases_passed": 1
+        },
+        "punctuation": {
+          "returncode": 0,
+          "assertions_passed": 1,
+          "test_cases_passed": 1
+        }
+      }
+    },
+    "copy2": {
+      "dotfiles": [
+        ".docs",
+        ".meta"
+      ],
+      "acronym_test_sha256": "be0acf6905900194c7f535339fb71a302103c649ff1a373eee773b6733627dec",
+      "executable": "build/acronym",
+      "compiled_cases": [
+        "basic",
+        "lowercase_words",
+        "punctuation",
+        "all_caps_word",
+        "punctuation_without_whitespace",
+        "very_long_abbreviation",
+        "consecutive_delimiters",
+        "apostrophes",
+        "underscore_emphasis"
+      ],
+      "cases_passed": 9,
+      "assertions_passed": 9,
+      "anchor_results": {
+        "basic": {
+          "returncode": 0,
+          "assertions_passed": 1,
+          "test_cases_passed": 1
+        },
+        "lowercase_words": {
+          "returncode": 0,
+          "assertions_passed": 1,
+          "test_cases_passed": 1
+        },
+        "punctuation": {
+          "returncode": 0,
+          "assertions_passed": 1,
+          "test_cases_passed": 1
+        }
+      }
+    },
+    "sha256_match_across_copies": true,
+    "learner_stub_hashes": {
+      "exercises/practice/acronym/acronym.cpp": "c8640b1d97b57ba844d6eed58f15ae2a9ad5d87b6c51bc95a14dc75c25482904",
+      "exercises/practice/acronym/acronym.h": "e9332bee74af74e6466937dfea83f5977c1bfcb2c4e997b4efe20f9d686a0f41"
+    },
+    "learner_stubs_unchanged": true
+  },
+  "tool_versions": {
+    "python": "3.14.7 (v3.14.7:823f0323ee6, Aug  5 2026, 07:07:01) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.4.1.1)"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,11 @@
+Task: R20-T052
+Exercise: exercises/practice/acronym
+Status: PASS
+Enabled test cases: 9 (basic, lowercase_words, punctuation, all_caps_word, punctuation_without_whitespace, very_long_abbreviation, consecutive_delimiters, apostrophes, underscore_emphasis)
+Copy 1 tests passed: 9 cases, 9 assertions
+Copy 2 tests passed: 9 cases, 9 assertions
+acronym_test.cpp SHA256 (orig/copy1/copy2): be0acf6905900194c7f535339fb71a302103c649ff1a373eee773b6733627dec
+Learner stubs unchanged: True
+Python: 3.14.7 (v3.14.7:823f0323ee6, Aug  5 2026, 07:07:01) [Clang 21.0.0 (clang-2100.1.1.101)]
+CMake: cmake version 4.5.1
+C++: Apple clang version 21.0.0 (clang-2100.4.1.1)
