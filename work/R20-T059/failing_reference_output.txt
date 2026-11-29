@@ -1,0 +1,11 @@
+FAIL: tests failed (the build runs the tests; exit code 2):
+[ 25%] Building CXX object CMakeFiles/two-bucket.dir/two_bucket_test.cpp.o
+[ 50%] Building CXX object CMakeFiles/two-bucket.dir/two_bucket.cpp.o
+[ 75%] Building CXX object CMakeFiles/two-bucket.dir/test/tests-main.cpp.o
+[100%] Linking CXX executable two-bucket
+[100%] Built target two-bucket
+make[2]: *** [CMakeFiles/test_two-bucket] Error 1
+make[1]: *** [CMakeFiles/test_two-bucket.dir/all] Error 2
+make: *** [all] Error 2
+
+exercise files unchanged: sha256 of every file matches before and after the run

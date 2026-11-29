@@ -1,0 +1,2 @@
+PASS: 9 test cases ran (23 assertions)
+exercise files unchanged: sha256 of every file matches before and after the run

@@ -1,0 +1,8 @@
+FAIL: zero-test run: no test cases ran
+Filters: no such test case
+No test cases matched 'no such test case'
+===============================================================================
+No tests ran
+
+
+exercise files unchanged: sha256 of every file matches before and after the run

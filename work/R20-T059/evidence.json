@@ -1,0 +1,89 @@
+{
+  "inputs": {
+    "declared_files": {
+      "solution": [
+        "two_bucket.cpp",
+        "two_bucket.h"
+      ],
+      "test": [
+        "two_bucket_test.cpp"
+      ],
+      "example": [
+        ".meta/example.cpp",
+        ".meta/example.h"
+      ]
+    },
+    "runner": "tools/course_checks/r20-t059.py",
+    "doc": "docs/maintenance/two-bucket.md",
+    "interrupt_after_seconds": 1.5
+  },
+  "expected_cases": 9,
+  "tests_toml_enabled": 9,
+  "scenarios": [
+    {
+      "label": "real_reference",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "learner_files_unchanged": true,
+      "temp_files_cleaned": true,
+      "learner_sha256": {
+        "two_bucket.cpp": "132c7916b097182db3cf6dfe273b7b6282365e52cdbe1326312b39e75c251d0d",
+        "two_bucket.h": "549b8d944d14ef5bab89d9573bdce27866b111d2b766bf04ba518d9fb19e980d",
+        "two_bucket_test.cpp": "886458136e857b899fa2b98ec3590be4625ead7c1dd623362e4b21f73558d4ff"
+      },
+      "first_output_line": "PASS: 9 test cases ran (23 assertions)"
+    },
+    {
+      "label": "failing_reference",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "learner_files_unchanged": true,
+      "temp_files_cleaned": true,
+      "learner_sha256": {
+        "two_bucket.cpp": "132c7916b097182db3cf6dfe273b7b6282365e52cdbe1326312b39e75c251d0d",
+        "two_bucket.h": "549b8d944d14ef5bab89d9573bdce27866b111d2b766bf04ba518d9fb19e980d",
+        "two_bucket_test.cpp": "886458136e857b899fa2b98ec3590be4625ead7c1dd623362e4b21f73558d4ff"
+      },
+      "first_output_line": "FAIL: tests failed (the build runs the tests; exit code 2):"
+    },
+    {
+      "label": "failing_test",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "learner_files_unchanged": true,
+      "temp_files_cleaned": true,
+      "learner_sha256": {
+        "two_bucket.cpp": "132c7916b097182db3cf6dfe273b7b6282365e52cdbe1326312b39e75c251d0d",
+        "two_bucket.h": "549b8d944d14ef5bab89d9573bdce27866b111d2b766bf04ba518d9fb19e980d",
+        "two_bucket_test.cpp": "289ba7196a17b4a83702b883ed86bce1d6c039001f088b480db69c174bf6bcd9"
+      },
+      "first_output_line": "FAIL: tests failed (the build runs the tests; exit code 2):"
+    },
+    {
+      "label": "empty_selection",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "learner_files_unchanged": true,
+      "temp_files_cleaned": true,
+      "learner_sha256": {
+        "two_bucket.cpp": "132c7916b097182db3cf6dfe273b7b6282365e52cdbe1326312b39e75c251d0d",
+        "two_bucket.h": "549b8d944d14ef5bab89d9573bdce27866b111d2b766bf04ba518d9fb19e980d",
+        "two_bucket_test.cpp": "886458136e857b899fa2b98ec3590be4625ead7c1dd623362e4b21f73558d4ff"
+      },
+      "first_output_line": "FAIL: zero-test run: no test cases ran"
+    },
+    {
+      "label": "interrupted_run",
+      "expected_exit": 130,
+      "actual_exit": 130,
+      "learner_files_unchanged": true,
+      "temp_files_cleaned": true,
+      "learner_sha256": {
+        "two_bucket.cpp": "132c7916b097182db3cf6dfe273b7b6282365e52cdbe1326312b39e75c251d0d",
+        "two_bucket.h": "549b8d944d14ef5bab89d9573bdce27866b111d2b766bf04ba518d9fb19e980d",
+        "two_bucket_test.cpp": "886458136e857b899fa2b98ec3590be4625ead7c1dd623362e4b21f73558d4ff"
+      },
+      "first_output_line": "INTERRUPTED: the run was stopped and the temporary copy was removed"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+INTERRUPTED: the run was stopped and the temporary copy was removed
+exercise files unchanged: sha256 of every file matches before and after the run
