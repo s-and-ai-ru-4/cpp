@@ -1,0 +1,65 @@
+{
+  "task_id": "R20-T033",
+  "exercise": "exercises/practice/isogram",
+  "tool_versions": {
+    "python3": "3.14.2",
+    "cmake": "cmake version 3.28.3",
+    "c++": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "git_head": "3ad5d0e"
+  },
+  "inputs": {
+    "named_cases": [
+      "empty_string",
+      "isogram_with_only_lower_case_characters",
+      "word_with_one_duplicated_character"
+    ],
+    "minimal_diagnostic_input": "aa",
+    "rejecting_suite_case": "word_with_one_duplicated_character"
+  },
+  "expected": {
+    "original_exit_code": 0,
+    "mutant_exit_code": "non-zero",
+    "mutant_named_case_exit_code": "non-zero",
+    "min_test_cases": 1,
+    "learner_files_unchanged": true
+  },
+  "actual": {
+    "named_cases_found": {
+      "empty_string": true,
+      "isogram_with_only_lower_case_characters": true,
+      "word_with_one_duplicated_character": true
+    },
+    "original_returncode": 0,
+    "original_test_cases": 14,
+    "original_assertions": 14,
+    "mutant_info": {
+      "file": "isogram.cpp",
+      "kind": "flip_duplicate_rejection",
+      "description": "Replaced first `return false;` with `return true;` in is_isogram so duplicate characters are not rejected."
+    },
+    "mutant_stage": "test_run",
+    "mutant_returncode": 8,
+    "mutant_test_cases": 14,
+    "mutant_reject_case_returncode": 1,
+    "mutant_reject_case_count": 1,
+    "learner_hashes_before": {
+      "isogram.cpp": "44bbc300923ce3dcd55ef4fc780ca23138fd5548f9db989ad2361cbf5b671f3b",
+      "isogram.h": "60d877487e1dba693bd2b6117c30848bb9f2c3bf56c43552ede6673cd2910cb9",
+      "isogram_test.cpp": "ee27360f09a9c89b1f7bc879a325557136e91b880472771e65a621886dfbb330"
+    },
+    "learner_hashes_after": {
+      "isogram.cpp": "44bbc300923ce3dcd55ef4fc780ca23138fd5548f9db989ad2361cbf5b671f3b",
+      "isogram.h": "60d877487e1dba693bd2b6117c30848bb9f2c3bf56c43552ede6673cd2910cb9",
+      "isogram_test.cpp": "ee27360f09a9c89b1f7bc879a325557136e91b880472771e65a621886dfbb330"
+    }
+  },
+  "assertions": {
+    "named_cases_present": true,
+    "original_passed": true,
+    "mutant_compiled": true,
+    "mutant_rejected_by_suite": true,
+    "mutant_rejected_by_named_case": true,
+    "learner_files_unchanged": true
+  },
+  "passed": true
+}
