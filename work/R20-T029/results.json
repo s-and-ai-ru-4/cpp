@@ -1,0 +1,88 @@
+{
+  "task_id": "R20-T029",
+  "exercise": "exercises/practice/resistor-color",
+  "tool_versions": {
+    "python3": "3.14.2",
+    "cmake": "cmake version 3.28.3",
+    "c++": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "git_head": "3ad5d0e"
+  },
+  "inputs": {
+    "named_cases": [
+      "Black",
+      "White",
+      "Orange"
+    ],
+    "scenarios": [
+      "real_reference",
+      "failing_reference",
+      "empty_test_selection"
+    ]
+  },
+  "expected": {
+    "real_reference_exit": 0,
+    "failing_reference_exit": "non-zero",
+    "empty_test_selection_exit": "non-zero",
+    "temp_dirs_cleaned": true,
+    "learner_hashes_unchanged": true
+  },
+  "actual": {
+    "named_cases_found": {
+      "Black": true,
+      "White": true,
+      "Orange": true
+    },
+    "real_reference": {
+      "runner_exit": 0,
+      "child_returncode": 0,
+      "test_cases": 4,
+      "assertions": 4,
+      "temp_dir_cleaned": true
+    },
+    "failing_reference": {
+      "runner_exit": 2,
+      "child_returncode": 2,
+      "test_cases": 4,
+      "temp_dir_cleaned": true,
+      "mutation": {
+        "file": "resistor_color.cpp",
+        "description": "Replaced \"black\" with \"not_black\" in temporary copy."
+      }
+    },
+    "empty_test_selection": {
+      "runner_exit": 2,
+      "child_returncode": 0,
+      "test_cases": 0,
+      "temp_dir_cleaned": true
+    },
+    "learner_hashes_initial": {
+      "resistor_color.cpp": "f534f122b51fa0a1a704f628a4c3de285b769c7cb3faa8e36dd7f12bc74c2c21",
+      "resistor_color.h": "cc7cf496d390ffae870effc31b39b957e7119146debc861f041abea56bde6702",
+      "resistor_color_test.cpp": "b78d09a0999f4c4ab4da1de8de64c421bbf583b494de12c65680506971956104"
+    },
+    "learner_hashes_after_real": {
+      "resistor_color.cpp": "f534f122b51fa0a1a704f628a4c3de285b769c7cb3faa8e36dd7f12bc74c2c21",
+      "resistor_color.h": "cc7cf496d390ffae870effc31b39b957e7119146debc861f041abea56bde6702",
+      "resistor_color_test.cpp": "b78d09a0999f4c4ab4da1de8de64c421bbf583b494de12c65680506971956104"
+    },
+    "learner_hashes_after_fail": {
+      "resistor_color.cpp": "f534f122b51fa0a1a704f628a4c3de285b769c7cb3faa8e36dd7f12bc74c2c21",
+      "resistor_color.h": "cc7cf496d390ffae870effc31b39b957e7119146debc861f041abea56bde6702",
+      "resistor_color_test.cpp": "b78d09a0999f4c4ab4da1de8de64c421bbf583b494de12c65680506971956104"
+    },
+    "learner_hashes_after_zero": {
+      "resistor_color.cpp": "f534f122b51fa0a1a704f628a4c3de285b769c7cb3faa8e36dd7f12bc74c2c21",
+      "resistor_color.h": "cc7cf496d390ffae870effc31b39b957e7119146debc861f041abea56bde6702",
+      "resistor_color_test.cpp": "b78d09a0999f4c4ab4da1de8de64c421bbf583b494de12c65680506971956104"
+    }
+  },
+  "assertions": {
+    "named_cases_present": true,
+    "real_reference_succeeded": true,
+    "failing_reference_nonzero_exit": true,
+    "zero_test_selection_nonzero_exit": true,
+    "temp_dirs_cleaned": true,
+    "learner_hashes_identical_after_all_runs": true
+  },
+  "passed": true
+}
