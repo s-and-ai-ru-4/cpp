@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "task_id": "R20-T039",
+  "exercise": "exercises/practice/isbn-verifier",
+  "reference_run": {
+    "returncode": 0,
+    "executed_cases": 19,
+    "stdout": "Passed all 19 test cases with 19 assertions."
+  },
+  "named_cases": {
+    "valid_isbn": {
+      "returncode": 0,
+      "executed_cases": 1,
+      "stdout": "Passed 1 test case with 1 assertion."
+    },
+    "invalid_isbn_check_digit": {
+      "returncode": 0,
+      "executed_cases": 1,
+      "stdout": "Passed 1 test case with 1 assertion."
+    },
+    "valid_isbn_with_a_check_digit_of_10": {
+      "returncode": 0,
+      "executed_cases": 1,
+      "stdout": "Passed 1 test case with 1 assertion."
+    }
+  },
+  "failing_reference_rejected": true,
+  "failing_reference_detail": "Test run failed (exit=4):",
+  "zero_test_rejected": true,
+  "zero_test_detail": "Zero-test run detected:",
+  "learner_hashes_before": {
+    "exercises/practice/isbn-verifier/isbn_verifier.cpp": "dfbdc54aed7ef1113e5ca82a58f393710bf63a0a6a6efc4b8ea6b371374b9986",
+    "exercises/practice/isbn-verifier/isbn_verifier.h": "963e128e9589c7438925a75ab5ff7d97c84612374f481fa5e574719194a997a3"
+  },
+  "learner_hashes_after": {
+    "exercises/practice/isbn-verifier/isbn_verifier.cpp": "dfbdc54aed7ef1113e5ca82a58f393710bf63a0a6a6efc4b8ea6b371374b9986",
+    "exercises/practice/isbn-verifier/isbn_verifier.h": "963e128e9589c7438925a75ab5ff7d97c84612374f481fa5e574719194a997a3"
+  },
+  "tool_versions": {
+    "python": "3.15.2",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.1.1.101)"
+  }
+}
