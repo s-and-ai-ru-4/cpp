@@ -1,0 +1,33 @@
+{
+  "task_id": "R20-T042",
+  "exercise": "exercises/practice/pig-latin",
+  "enabled_toml_cases": 23,
+  "executed_cases_run1": 23,
+  "executed_cases_run2": 23,
+  "anchor_cases": [
+    "word beginning with a",
+    "word beginning with e",
+    "word beginning with i"
+  ],
+  "anchor_results": {
+    "word beginning with a": "Passed 1 test case with 1 assertion.",
+    "word beginning with e": "Passed 1 test case with 1 assertion.",
+    "word beginning with i": "Passed 1 test case with 1 assertion."
+  },
+  "reproducible_test_files": true,
+  "learner_hashes_before": {
+    "exercises/practice/pig-latin/pig_latin.cpp": "d2bf7f02112dbf1647626c685b02fb24afa54e8627b6c699e88e20a3853fcdd4",
+    "exercises/practice/pig-latin/pig_latin.h": "3cce33346dd1f85dd1ad99db5647b50dbb78324c39283d4a9254f81a89d28c36"
+  },
+  "learner_hashes_after": {
+    "exercises/practice/pig-latin/pig_latin.cpp": "d2bf7f02112dbf1647626c685b02fb24afa54e8627b6c699e88e20a3853fcdd4",
+    "exercises/practice/pig-latin/pig_latin.h": "3cce33346dd1f85dd1ad99db5647b50dbb78324c39283d4a9254f81a89d28c36"
+  },
+  "tool_versions": {
+    "python": "3.15.2",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.1.1.101)"
+  },
+  "test_output_run1": "Passed all 23 test cases with 23 assertions.",
+  "status": "PASS"
+}
