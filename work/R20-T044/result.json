@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "task_id": "R20-T044",
+  "exercise": "exercises/practice/anagram",
+  "before": {
+    "returncode": 0,
+    "executed_cases": 16,
+    "stdout": "Passed all 16 test cases with 16 assertions.",
+    "baseline_cases": {
+      "no_matches": "Passed 1 test case with 1 assertion.",
+      "detects_two_anagrams": "Passed 1 test case with 1 assertion.",
+      "does_not_detect_anagram_subsets": "Passed 1 test case with 1 assertion."
+    }
+  },
+  "after": {
+    "returncode": 0,
+    "executed_cases": 16,
+    "stdout": "Passed all 16 test cases with 16 assertions.",
+    "baseline_cases": {
+      "no_matches": "Passed 1 test case with 1 assertion.",
+      "detects_two_anagrams": "Passed 1 test case with 1 assertion.",
+      "does_not_detect_anagram_subsets": "Passed 1 test case with 1 assertion."
+    }
+  },
+  "outputs_match": true,
+  "learner_hashes_before": {
+    "exercises/practice/anagram/anagram.cpp": "ca14b6d1fe09e9843daf6b757c3a2b0e6bf2e319513e5f55f4c9ca2b6a946dcf",
+    "exercises/practice/anagram/anagram.h": "3ff3fb4c8a206e306960e4664ff144e00276a0425884dec8e1676a119ae6f024"
+  },
+  "learner_hashes_after": {
+    "exercises/practice/anagram/anagram.cpp": "ca14b6d1fe09e9843daf6b757c3a2b0e6bf2e319513e5f55f4c9ca2b6a946dcf",
+    "exercises/practice/anagram/anagram.h": "3ff3fb4c8a206e306960e4664ff144e00276a0425884dec8e1676a119ae6f024"
+  },
+  "tool_versions": {
+    "python": "3.15.2",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.1.1.101)"
+  }
+}
