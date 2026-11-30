@@ -1,0 +1,107 @@
+{
+  "task_id": "R20-T028",
+  "exercise": "exercises/practice/raindrops",
+  "tool_versions": {
+    "python3": "3.14.2",
+    "cmake": "cmake version 3.28.3",
+    "c++": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "git_head": "b787f2a"
+  },
+  "inputs": {
+    "config_files": {
+      "solution": [
+        "raindrops.cpp",
+        "raindrops.h"
+      ],
+      "test": [
+        "raindrops_test.cpp"
+      ],
+      "example": [
+        ".meta/example.cpp",
+        ".meta/example.h"
+      ]
+    },
+    "named_cases": [
+      "the_sound_for_1_is_1",
+      "the_sound_for_3_is_pling",
+      "the_sound_for_5_is_plang"
+    ]
+  },
+  "expected": {
+    "real_metadata_valid": true,
+    "invalid_fixtures_rejected": 3,
+    "reference_exit_code": 0,
+    "min_test_cases": 1,
+    "learner_files_unchanged": true
+  },
+  "actual": {
+    "real_metadata_valid": true,
+    "real_metadata_errors": [],
+    "fixtures": {
+      "missing_reference": {
+        "passed_validation": false,
+        "failed_for_intended_reason": true,
+        "errors": [
+          {
+            "code": "missing_reference",
+            "category": "example",
+            "path": ".meta/does_not_exist_example.cpp",
+            "detail": "Declared example file does not exist: .meta/does_not_exist_example.cpp"
+          }
+        ]
+      },
+      "missing_test": {
+        "passed_validation": false,
+        "failed_for_intended_reason": true,
+        "errors": [
+          {
+            "code": "missing_test",
+            "category": "test",
+            "path": "does_not_exist_raindrops_test.cpp",
+            "detail": "Declared test file does not exist: does_not_exist_raindrops_test.cpp"
+          }
+        ]
+      },
+      "outside_exercise": {
+        "passed_validation": false,
+        "failed_for_intended_reason": true,
+        "errors": [
+          {
+            "code": "outside_exercise",
+            "category": "solution",
+            "path": "../outside_escape.cpp",
+            "detail": "Path escapes exercise directory: ../outside_escape.cpp"
+          }
+        ]
+      }
+    },
+    "named_cases_found": {
+      "the_sound_for_1_is_1": true,
+      "the_sound_for_3_is_pling": true,
+      "the_sound_for_5_is_plang": true
+    },
+    "reference_returncode": 0,
+    "reference_test_cases": 18,
+    "reference_assertions": 18,
+    "learner_hashes_before": {
+      "raindrops.cpp": "7d40b1b01115a79171f3e68ae112c8fdd40adb7e67ee1a09e55f65ce02b477f9",
+      "raindrops.h": "89ae4c80cfcb535e7a225ce99d6fad96ccc0d555c6ccb6509fd308cc0b8a55bb",
+      "raindrops_test.cpp": "e592c38ee35671f4ecf316d3446a1d47d95b3d5e88c0ec67f1ac8fefc5053859"
+    },
+    "learner_hashes_after": {
+      "raindrops.cpp": "7d40b1b01115a79171f3e68ae112c8fdd40adb7e67ee1a09e55f65ce02b477f9",
+      "raindrops.h": "89ae4c80cfcb535e7a225ce99d6fad96ccc0d555c6ccb6509fd308cc0b8a55bb",
+      "raindrops_test.cpp": "e592c38ee35671f4ecf316d3446a1d47d95b3d5e88c0ec67f1ac8fefc5053859"
+    }
+  },
+  "assertions": {
+    "real_metadata_valid": true,
+    "fixture_missing_reference_rejected": true,
+    "fixture_missing_test_rejected": true,
+    "fixture_outside_exercise_rejected": true,
+    "named_cases_present": true,
+    "reference_tests_passed": true,
+    "learner_files_unchanged": true
+  },
+  "passed": true
+}
