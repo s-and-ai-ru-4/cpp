@@ -1,0 +1,4 @@
+age_in_seconds|seconds|1000000.000000000
+age_in_earth_years|on_earth|31.688087814
+age_in_mercury_years|on_earth|67.648860750
+age_in_mercury_years|on_mercury|280.879334240
