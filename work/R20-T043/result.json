@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "task_id": "R20-T043",
+  "exercise": "exercises/practice/dnd-character",
+  "mutant": "return (score - 10) / 2; (integer division truncating toward zero)",
+  "smallest_rejecting_input": 3,
+  "rejecting_test_uuid": "1e9ae1dc-35bd-43ba-aa08-e4b94c20fa37",
+  "reference": {
+    "returncode": 0,
+    "stdout": "Passed all 18 test cases with 24 assertions.",
+    "executed_cases": 18,
+    "named_cases": {
+      "ability modifier for score 3 is -4": {
+        "returncode": 0,
+        "output": "Passed 1 test case with 1 assertion."
+      },
+      "ability modifier for score 4 is -3": {
+        "returncode": 0,
+        "output": "Passed 1 test case with 1 assertion."
+      },
+      "ability modifier for score 5 is -3": {
+        "returncode": 0,
+        "output": "Passed 1 test case with 1 assertion."
+      }
+    }
+  },
+  "mutant_run": {
+    "returncode": 4,
+    "stdout": "/private/var/folders/bt/k1_9r2ms6h52jsqz75n8vdw00000gn/T/r20_t043_vgk3v3mp/dnd-character/dnd_character_test.cpp:31: FAILED: -4 == dnd_character::modifier(3) for: -4 == -3\n/private/var/folders/bt/k1_9r2ms6h52jsqz75n8vdw00000gn/T/r20_t043_vgk3v3mp/dnd-character/dnd_character_test.cpp:43: FAILED: -3 == dnd_character::modifier(5) for: -3 == -2\n/private/var/folders/bt/k1_9r2ms6h52jsqz75n8vdw00000gn/T/r20_t043_vgk3v3mp/dnd-character/dnd_character_test.cpp:53: FAILED: -2 == dnd_character::modifier(7) for: -2 == -1\n/private/var/folders/bt/k1_9r2ms6h52jsqz75n8vdw00000gn/T/r20_t043_vgk3v3mp/dnd-character/dnd_character_test.cpp:63: FAILED: -1 == dnd_character::modifier(9) for: -1 == 0\nFailed 4 test cases, failed 4 assertions.",
+    "executed_cases": 0,
+    "named_cases": {
+      "ability modifier for score 3 is -4": {
+        "returncode": 1,
+        "output": "/private/var/folders/bt/k1_9r2ms6h52jsqz75n8vdw00000gn/T/r20_t043_vgk3v3mp/dnd-character/dnd_character_test.cpp:31: FAILED: -4 == dnd_character::modifier(3) for: -4 == -3\nFailed 1 test case, failed 1 assertion."
+      },
+      "ability modifier for score 4 is -3": {
+        "returncode": 0,
+        "output": "Passed 1 test case with 1 assertion."
+      },
+      "ability modifier for score 5 is -3": {
+        "returncode": 1,
+        "output": "/private/var/folders/bt/k1_9r2ms6h52jsqz75n8vdw00000gn/T/r20_t043_vgk3v3mp/dnd-character/dnd_character_test.cpp:43: FAILED: -3 == dnd_character::modifier(5) for: -3 == -2\nFailed 1 test case, failed 1 assertion."
+      }
+    }
+  },
+  "learner_hashes_before": {
+    "exercises/practice/dnd-character/dnd_character.cpp": "6c319692509a512018956cb44623882acd40523179ab6f32f2c848a89fd9cf9c",
+    "exercises/practice/dnd-character/dnd_character.h": "811ddf6043bc35e09fcc886d2ac7824dc7d366d880cfc5160c489de9aaff8c53"
+  },
+  "learner_hashes_after": {
+    "exercises/practice/dnd-character/dnd_character.cpp": "6c319692509a512018956cb44623882acd40523179ab6f32f2c848a89fd9cf9c",
+    "exercises/practice/dnd-character/dnd_character.h": "811ddf6043bc35e09fcc886d2ac7824dc7d366d880cfc5160c489de9aaff8c53"
+  },
+  "tool_versions": {
+    "python": "3.15.2",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.1.1.101)"
+  }
+}
