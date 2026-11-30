@@ -1,0 +1,19 @@
+{
+  "task": "R20-T054",
+  "exercise": "pascals-triangle",
+  "versions": {
+    "Python": "Python 3.14.7",
+    "CMake": "cmake version 4.5.1",
+    "Compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)"
+  },
+  "before": {
+    "exit_code": 0,
+    "test_count": 8
+  },
+  "after": {
+    "exit_code": 0,
+    "test_count": 8
+  },
+  "behavior_matches": true,
+  "learner_files_modified": false
+}

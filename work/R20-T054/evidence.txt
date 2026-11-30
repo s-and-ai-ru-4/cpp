@@ -1,0 +1,52 @@
+TASK: R20-T054
+STUDENT: Dhruv Rathi
+STUDENT ID: 2601010118
+EXERCISE: Pascal's Triangle
+
+READABILITY IMPROVEMENT
+The ambiguous local variables were renamed:
+res -> rows
+i -> rowIndex
+rowNum -> currentRow
+k -> columnIndex
+val -> coefficient
+
+The mathematical calculation and algorithm remain unchanged.
+The new names make the purpose of each variable easier to understand.
+
+BEHAVIORAL TRACE
+
+zero_rows:
+Input: 0
+The outer loop executes zero times.
+Result: []
+
+single_row:
+Input: 1
+rowIndex = 0
+coefficient starts at 1.
+The first row becomes [1].
+Result: [[1]]
+
+two_rows:
+Input: 2
+First row: [1]
+Second row: [1, 1]
+Result: [[1], [1, 1]]
+
+AUTOMATED VERIFICATION
+Command: python3 work/R20-T054/check.py
+
+Original reference: 8 tests passed.
+Improved reference: 8 tests passed.
+Before/after outputs: Identical.
+Learner solution: Unchanged.
+No new dependencies introduced.
+No public API changes introduced.
+
+Python: Python 3.14.7
+CMake: cmake version 4.5.1
+Compiler: Apple clang version 21.0.0 (clang-2100.4.1.1)
+
+See results.json, before_output.txt and after_output.txt
+for machine-generated verification evidence.

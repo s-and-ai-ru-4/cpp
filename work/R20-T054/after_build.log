@@ -1,0 +1,9 @@
+[ 25%] Building CXX object CMakeFiles/pascals-triangle.dir/pascals_triangle_test.cpp.o
+[ 50%] Building CXX object CMakeFiles/pascals-triangle.dir/pascals_triangle.cpp.o
+[ 75%] Building CXX object CMakeFiles/pascals-triangle.dir/test/tests-main.cpp.o
+[100%] Linking CXX executable pascals-triangle
+[100%] Built target pascals-triangle
+===============================================================================
+All tests passed (8 assertions in 8 test cases)
+
+[100%] Built target test_pascals-triangle
