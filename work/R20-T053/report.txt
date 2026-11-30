@@ -1,0 +1,10 @@
+Task: R20-T053
+Exercise: exercises/practice/kindergarten-garden
+Status: PASS
+Original reference: 17 cases passed, 17 assertions passed (exit 0)
+Mutant (2 * (student.at(0) - 'A') -> (student.at(0) - 'A')): 3 passed, 14 failed (exit 14)
+Rejecting anchor case 'garden with two students': passed=False (exit 1)
+Learner stubs unchanged: True
+Python: 3.14.7 (v3.14.7:823f0323ee6, Aug  5 2026, 07:07:01) [Clang 21.0.0 (clang-2100.1.1.101)]
+CMake: cmake version 4.5.1
+C++: Apple clang version 21.0.0 (clang-2100.4.1.1)

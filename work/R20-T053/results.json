@@ -1,0 +1,111 @@
+{
+  "task": "R20-T053",
+  "exercise": "exercises/practice/kindergarten-garden",
+  "inputs": {
+    "config_json": "exercises/practice/kindergarten-garden/.meta/config.json",
+    "tests_toml": "exercises/practice/kindergarten-garden/.meta/tests.toml",
+    "solution_files": [
+      "exercises/practice/kindergarten-garden/kindergarten_garden.cpp",
+      "exercises/practice/kindergarten-garden/kindergarten_garden.h"
+    ],
+    "test_files": [
+      "exercises/practice/kindergarten-garden/kindergarten_garden_test.cpp"
+    ],
+    "example_files": [
+      "exercises/practice/kindergarten-garden/.meta/example.cpp",
+      "exercises/practice/kindergarten-garden/.meta/example.h"
+    ],
+    "enabled_case_count": 17,
+    "anchor_cases": [
+      "garden with single student",
+      "different garden with single student",
+      "garden with two students"
+    ],
+    "mutant": {
+      "target": "2 * (student.at(0) - 'A')",
+      "replacement": "(student.at(0) - 'A')",
+      "rejecting_case": "garden with two students",
+      "smallest_diagnostic_input": {
+        "diagram": "GGCC\\nGGGG",
+        "student": "Bob"
+      }
+    }
+  },
+  "expected": {
+    "original_cases_passed": 17,
+    "original_exit_code": 0,
+    "mutant_rejected_by": "garden with two students",
+    "learner_stubs_unchanged": true
+  },
+  "actual": {
+    "original": {
+      "returncode": 0,
+      "cases_passed": 17,
+      "assertions_passed": 17,
+      "anchor_results": {
+        "garden with single student": {
+          "returncode": 0,
+          "cases_passed": 1,
+          "assertions_passed": 1
+        },
+        "different garden with single student": {
+          "returncode": 0,
+          "cases_passed": 1,
+          "assertions_passed": 1
+        },
+        "garden with two students": {
+          "returncode": 0,
+          "cases_passed": 1,
+          "assertions_passed": 1
+        }
+      }
+    },
+    "mutant": {
+      "returncode": 14,
+      "total_cases": 17,
+      "cases_passed": 3,
+      "cases_failed": 14,
+      "anchor_results": {
+        "garden with single student": {
+          "returncode": 0,
+          "passed": true,
+          "output_tail": [
+            "Filters: garden with single student",
+            "===============================================================================",
+            "All tests passed (1 assertion in 1 test case)"
+          ]
+        },
+        "different garden with single student": {
+          "returncode": 0,
+          "passed": true,
+          "output_tail": [
+            "Filters: different garden with single student",
+            "===============================================================================",
+            "All tests passed (1 assertion in 1 test case)"
+          ]
+        },
+        "garden with two students": {
+          "returncode": 1,
+          "passed": false,
+          "output_tail": [
+            "",
+            "===============================================================================",
+            "test cases: 1 | 1 failed",
+            "assertions: 1 | 1 failed"
+          ]
+        }
+      }
+    },
+    "learner_stub_hashes": {
+      "exercises/practice/kindergarten-garden/kindergarten_garden.cpp": "153fce15a797b3551ee8fec9919280e7315b0436d08697fa98f243f0de9806f5",
+      "exercises/practice/kindergarten-garden/kindergarten_garden.h": "809747171586de3129d1a31d384e7d7f1edd29651e4225b0e7cd869accc3001c"
+    },
+    "learner_stubs_unchanged": true
+  },
+  "tool_versions": {
+    "python": "3.14.7 (v3.14.7:823f0323ee6, Aug  5 2026, 07:07:01) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.4.1.1)"
+  },
+  "status": "PASS"
+}
