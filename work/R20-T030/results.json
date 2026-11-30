@@ -1,0 +1,94 @@
+{
+  "task_id": "R20-T030",
+  "exercise": "exercises/practice/spiral-matrix",
+  "tool_versions": {
+    "python3": "3.14.2",
+    "cmake": "cmake version 3.28.3",
+    "c++": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "git_head": "3ad5d0e"
+  },
+  "inputs": {
+    "named_cases": [
+      "empty spiral",
+      "trivial spiral",
+      "spiral of size 2"
+    ],
+    "decision_table_inputs": [
+      {
+        "case": "empty spiral",
+        "size": 0,
+        "expected": []
+      },
+      {
+        "case": "trivial spiral",
+        "size": 1,
+        "expected": [
+          [
+            1
+          ]
+        ]
+      },
+      {
+        "case": "spiral of size 2",
+        "size": 2,
+        "expected": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  "expected": {
+    "full_suite_exit_code": 0,
+    "min_test_cases": 1,
+    "all_named_cases_pass": true,
+    "learner_files_unchanged": true
+  },
+  "actual": {
+    "full_suite_returncode": 0,
+    "full_suite_test_cases": 6,
+    "full_suite_assertions": 6,
+    "named_case_runs": {
+      "empty spiral": {
+        "matched_test_name": "empty spiral",
+        "returncode": 0,
+        "test_cases": 1,
+        "assertions": 1
+      },
+      "trivial spiral": {
+        "matched_test_name": "trivial spiral",
+        "returncode": 0,
+        "test_cases": 1,
+        "assertions": 1
+      },
+      "spiral of size 2": {
+        "matched_test_name": "spiral of size 2",
+        "returncode": 0,
+        "test_cases": 1,
+        "assertions": 1
+      }
+    },
+    "learner_hashes_before": {
+      "spiral_matrix.cpp": "08a1473c9cd534595b559c9c7bf31f0dd225efdf7889ac7fd94ce163287e2daa",
+      "spiral_matrix.h": "b4de3f6c19164746f8c4f3227e16e7657486c169fa930d3793da033a96e76c5a",
+      "spiral_matrix_test.cpp": "406cce0e7cf16487fdd12df030bbf5fcfe57aeb36078c8eb13b16c1f8267239e"
+    },
+    "learner_hashes_after": {
+      "spiral_matrix.cpp": "08a1473c9cd534595b559c9c7bf31f0dd225efdf7889ac7fd94ce163287e2daa",
+      "spiral_matrix.h": "b4de3f6c19164746f8c4f3227e16e7657486c169fa930d3793da033a96e76c5a",
+      "spiral_matrix_test.cpp": "406cce0e7cf16487fdd12df030bbf5fcfe57aeb36078c8eb13b16c1f8267239e"
+    }
+  },
+  "assertions": {
+    "full_suite_passed": true,
+    "all_named_cases_matched_and_passed": true,
+    "learner_files_unchanged": true
+  },
+  "passed": true
+}
