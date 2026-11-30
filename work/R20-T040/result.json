@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "task_id": "R20-T040",
+  "exercise": "exercises/practice/eliuds-eggs",
+  "executed_cases": 4,
+  "all_tests_output": "Passed all 4 test cases with 4 assertions.",
+  "named_cases": {
+    "0 eggs": {
+      "input": 0,
+      "binary": "0",
+      "expected": 0,
+      "returncode": 0,
+      "output": "Passed 1 test case with 1 assertion."
+    },
+    "1 egg": {
+      "input": 16,
+      "binary": "10000",
+      "expected": 1,
+      "returncode": 0,
+      "output": "Passed 1 test case with 1 assertion."
+    },
+    "4 eggs": {
+      "input": 89,
+      "binary": "1011001",
+      "expected": 4,
+      "returncode": 0,
+      "output": "Passed 1 test case with 1 assertion."
+    }
+  },
+  "learner_hashes_before": {
+    "exercises/practice/eliuds-eggs/eliuds_eggs.cpp": "ed18ce2a31ffa0f4640051aa638f3462cdcd6a53ada64e821e04245995839c48",
+    "exercises/practice/eliuds-eggs/eliuds_eggs.h": "60c6867870573bf55794f289f5830fbcdba1378ac3b1012caa8aaa03ad912b55"
+  },
+  "learner_hashes_after": {
+    "exercises/practice/eliuds-eggs/eliuds_eggs.cpp": "ed18ce2a31ffa0f4640051aa638f3462cdcd6a53ada64e821e04245995839c48",
+    "exercises/practice/eliuds-eggs/eliuds_eggs.h": "60c6867870573bf55794f289f5830fbcdba1378ac3b1012caa8aaa03ad912b55"
+  },
+  "tool_versions": {
+    "python": "3.15.2",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.1.1.101)"
+  }
+}
