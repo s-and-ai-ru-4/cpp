@@ -6,6 +6,10 @@
 
 namespace yacht {
 
+// Fixed-domain bound: Yacht rules and std::array<int, 5> fix N = 5 dice
+// (values 1..6). std::accumulate always visits all 5 elements once: 5
+// comparisons (i == target), k additions where 0 <= k <= 5 is the match count,
+// and 0 heap allocations -> O(1) time and O(1) auxiliary space.
 int simple_scores(const std::array<int, 5>& dice, int target) {
     return std::accumulate(
         dice.begin(), dice.end(), 0,
