@@ -1,0 +1,154 @@
+{
+  "task": "R20-T038",
+  "exercise": "exercises/practice/minesweeper",
+  "named_cases": [
+    "no rows",
+    "no columns",
+    "no mines"
+  ],
+  "config_resolved": {
+    "solution": [
+      "minesweeper.cpp",
+      "minesweeper.h"
+    ],
+    "test": [
+      "minesweeper_test.cpp"
+    ],
+    "example": [
+      ".meta/example.cpp",
+      ".meta/example.h"
+    ]
+  },
+  "learner_stub": {
+    "unsolved": true,
+    "build_exit_code": 2
+  },
+  "maintenance_doc": {
+    "path": "docs/maintenance/minesweeper.md",
+    "verified": true
+  },
+  "metadata_checks": {
+    "real_config": {
+      "ok": true,
+      "exercise_dir": "/Users/shaswatprasad/.gemini/antigravity/scratch/cpp/exercises/practice/minesweeper",
+      "files": {
+        "solution": [
+          "minesweeper.cpp",
+          "minesweeper.h"
+        ],
+        "test": [
+          "minesweeper_test.cpp"
+        ],
+        "example": [
+          ".meta/example.cpp",
+          ".meta/example.h"
+        ]
+      }
+    },
+    "invalid_fixtures": [
+      {
+        "fixture": "missing_reference",
+        "expected_reason": "missing_reference",
+        "actual_reason": "missing_reference",
+        "exit_code": 1,
+        "failed_as_intended": true
+      },
+      {
+        "fixture": "missing_test",
+        "expected_reason": "missing_test",
+        "actual_reason": "missing_test",
+        "exit_code": 1,
+        "failed_as_intended": true
+      },
+      {
+        "fixture": "outside_exercise",
+        "expected_reason": "outside_exercise",
+        "actual_reason": "outside_exercise",
+        "exit_code": 1,
+        "failed_as_intended": true
+      }
+    ]
+  },
+  "tool_versions": {
+    "python": "3.14.6 (v3.14.6:c63aec69bd5, Jun 10 2026, 08:07:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.1.1.101)"
+  },
+  "executed_cases": 12,
+  "assertions_passed": 12,
+  "assertions_failed": 0,
+  "cases": [
+    {
+      "name": "no rows",
+      "passed": true,
+      "original": "expected == minesweeper::annotate({})",
+      "expanded": "{  } == {  }"
+    },
+    {
+      "name": "no columns",
+      "passed": true,
+      "original": "expected == minesweeper::annotate({\"\"})",
+      "expanded": "{ \"\" } == { \"\" }"
+    },
+    {
+      "name": "no mines",
+      "passed": true,
+      "original": "expected == minesweeper::annotate({\"   \", \"   \", \"   \"})",
+      "expanded": "{ \"   \", \"   \", \"   \" }\n==\n{ \"   \", \"   \", \"   \" }"
+    },
+    {
+      "name": "minefield with only mines",
+      "passed": true,
+      "original": "expected == minesweeper::annotate({\"***\", \"***\", \"***\"})",
+      "expanded": "{ \"***\", \"***\", \"***\" }\n==\n{ \"***\", \"***\", \"***\" }"
+    },
+    {
+      "name": "mine surrounded by spaces",
+      "passed": true,
+      "original": "expected == minesweeper::annotate({\"   \", \" * \", \"   \"})",
+      "expanded": "{ \"111\", \"1*1\", \"111\" }\n==\n{ \"111\", \"1*1\", \"111\" }"
+    },
+    {
+      "name": "space surrounded by mines",
+      "passed": true,
+      "original": "expected == minesweeper::annotate({\"***\", \"* *\", \"***\"})",
+      "expanded": "{ \"***\", \"*8*\", \"***\" }\n==\n{ \"***\", \"*8*\", \"***\" }"
+    },
+    {
+      "name": "horizontal line",
+      "passed": true,
+      "original": "expected == minesweeper::annotate({\" * * \"})",
+      "expanded": "{ \"1*2*1\" } == { \"1*2*1\" }"
+    },
+    {
+      "name": "horizontal line, mines at edges",
+      "passed": true,
+      "original": "expected == minesweeper::annotate({\"*   *\"})",
+      "expanded": "{ \"*1 1*\" } == { \"*1 1*\" }"
+    },
+    {
+      "name": "vertical line",
+      "passed": true,
+      "original": "expected == minesweeper::annotate({\" \", \"*\", \" \", \"*\", \" \"})",
+      "expanded": "{ \"1\", \"*\", \"2\", \"*\", \"1\" }\n==\n{ \"1\", \"*\", \"2\", \"*\", \"1\" }"
+    },
+    {
+      "name": "vertical line, mines at edges",
+      "passed": true,
+      "original": "expected == minesweeper::annotate({\"*\", \" \", \" \", \" \", \"*\"})",
+      "expanded": "{ \"*\", \"1\", \" \", \"1\", \"*\" }\n==\n{ \"*\", \"1\", \" \", \"1\", \"*\" }"
+    },
+    {
+      "name": "cross",
+      "passed": true,
+      "original": "expected == minesweeper::annotate( {\"  *  \", \"  *  \", \"*****\", \"  *  \", \"  *  \"})",
+      "expanded": "{ \" 2*2 \", \"25*52\", \"*****\", \"25*52\", \" 2*2 \" }\n==\n{ \" 2*2 \", \"25*52\", \"*****\", \"25*52\", \" 2*2 \" }"
+    },
+    {
+      "name": "large minefield",
+      "passed": true,
+      "original": "expected == minesweeper::annotate({\" *  * \", \"  *   \", \"    * \", \"   * *\", \" *  * \", \"      \"})",
+      "expanded": "{ \"1*22*1\", \"12*322\", \" 123*2\", \"112*4*\", \"1*22*2\", \"111111\" }\n==\n{ \"1*22*1\", \"12*322\", \" 123*2\", \"112*4*\", \"1*22*2\", \"111111\" }"
+    }
+  ]
+}
