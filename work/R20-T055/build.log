@@ -1,0 +1,9 @@
+[ 25%] Building CXX object CMakeFiles/binary-search-tree.dir/binary_search_tree_test.cpp.o
+[ 50%] Building CXX object CMakeFiles/binary-search-tree.dir/binary_search_tree.cpp.o
+[ 75%] Building CXX object CMakeFiles/binary-search-tree.dir/test/tests-main.cpp.o
+[100%] Linking CXX executable binary-search-tree
+[100%] Built target binary-search-tree
+===============================================================================
+All tests passed (69 assertions in 12 test cases)
+
+[100%] Built target test_binary-search-tree

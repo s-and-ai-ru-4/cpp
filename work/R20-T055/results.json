@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "executed_test_cases": 12,
+  "metadata_entries": 10,
+  "required_cases_present": [
+    "data_is_retained",
+    "smaller_number_at_left_node",
+    "same_number_at_left_node"
+  ],
+  "comparison_counts": {
+    "one_node": 0,
+    "two_nodes": 1,
+    "six_nodes": 10
+  },
+  "timing_repetitions_per_size": 5,
+  "cost_results": [
+    {
+      "case": "one_node",
+      "nodes": 1,
+      "comparisons": 0,
+      "repetitions": 5,
+      "samples_ns": [
+        0,
+        0,
+        0,
+        0,
+        42
+      ],
+      "median_ns": 0,
+      "expected_inorder": [
+        4
+      ]
+    },
+    {
+      "case": "two_nodes",
+      "nodes": 2,
+      "comparisons": 1,
+      "repetitions": 5,
+      "samples_ns": [
+        42,
+        42,
+        42,
+        42,
+        41
+      ],
+      "median_ns": 42,
+      "expected_inorder": [
+        2,
+        4
+      ]
+    },
+    {
+      "case": "six_nodes",
+      "nodes": 6,
+      "comparisons": 10,
+      "repetitions": 5,
+      "samples_ns": [
+        166,
+        167,
+        166,
+        83,
+        125
+      ],
+      "median_ns": 166,
+      "expected_inorder": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "learner_solution_unchanged": true
+}

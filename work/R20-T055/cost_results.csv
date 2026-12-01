@@ -1,0 +1,4 @@
+case,nodes,comparisons,repetitions,median_nanoseconds,samples_nanoseconds
+one_node,1,0,5,0,0;0;0;0;42
+two_nodes,2,1,5,42,42;42;42;42;41
+six_nodes,6,10,5,166,166;167;166;83;125
