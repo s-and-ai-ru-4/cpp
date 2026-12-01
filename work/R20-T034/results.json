@@ -1,0 +1,230 @@
+{
+  "task": "R20-T034",
+  "exercise": "exercises/practice/roman-numerals",
+  "named_baseline_cases": [
+    "1_is_i",
+    "2_is_ii",
+    "3_is_iii"
+  ],
+  "config_resolved": {
+    "solution": [
+      "roman_numerals.cpp",
+      "roman_numerals.h"
+    ],
+    "test": [
+      "roman_numerals_test.cpp"
+    ],
+    "example": [
+      ".meta/example.cpp",
+      ".meta/example.h"
+    ]
+  },
+  "learner_stub": {
+    "unsolved": true,
+    "build_exit_code": 2
+  },
+  "tool_versions": {
+    "python": "3.14.6 (v3.14.6:c63aec69bd5, Jun 10 2026, 08:07:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.1.1.101)"
+  },
+  "executed_cases": 27,
+  "assertions_passed": 27,
+  "assertions_failed": 0,
+  "before_after_comparison": {
+    "source": "git:main",
+    "executed_cases": 27,
+    "all_cases_identical": true
+  },
+  "cases": [
+    {
+      "name": "1_is_i",
+      "input": 1,
+      "expected": "I",
+      "actual": "I",
+      "passed": true
+    },
+    {
+      "name": "2_is_ii",
+      "input": 2,
+      "expected": "II",
+      "actual": "II",
+      "passed": true
+    },
+    {
+      "name": "3_is_iii",
+      "input": 3,
+      "expected": "III",
+      "actual": "III",
+      "passed": true
+    },
+    {
+      "name": "4_is_iv",
+      "input": 4,
+      "expected": "IV",
+      "actual": "IV",
+      "passed": true
+    },
+    {
+      "name": "5_is_v",
+      "input": 5,
+      "expected": "V",
+      "actual": "V",
+      "passed": true
+    },
+    {
+      "name": "6_is_vi",
+      "input": 6,
+      "expected": "VI",
+      "actual": "VI",
+      "passed": true
+    },
+    {
+      "name": "9_is_ix",
+      "input": 9,
+      "expected": "IX",
+      "actual": "IX",
+      "passed": true
+    },
+    {
+      "name": "16_is_xvi",
+      "input": 16,
+      "expected": "XVI",
+      "actual": "XVI",
+      "passed": true
+    },
+    {
+      "name": "27_is_xxvii",
+      "input": 27,
+      "expected": "XXVII",
+      "actual": "XXVII",
+      "passed": true
+    },
+    {
+      "name": "48_is_xlviii",
+      "input": 48,
+      "expected": "XLVIII",
+      "actual": "XLVIII",
+      "passed": true
+    },
+    {
+      "name": "49_is_xlix",
+      "input": 49,
+      "expected": "XLIX",
+      "actual": "XLIX",
+      "passed": true
+    },
+    {
+      "name": "59_is_lix",
+      "input": 59,
+      "expected": "LIX",
+      "actual": "LIX",
+      "passed": true
+    },
+    {
+      "name": "66_is_lxvi",
+      "input": 66,
+      "expected": "LXVI",
+      "actual": "LXVI",
+      "passed": true
+    },
+    {
+      "name": "93_is_xciii",
+      "input": 93,
+      "expected": "XCIII",
+      "actual": "XCIII",
+      "passed": true
+    },
+    {
+      "name": "141_is_cxli",
+      "input": 141,
+      "expected": "CXLI",
+      "actual": "CXLI",
+      "passed": true
+    },
+    {
+      "name": "163_is_clxiii",
+      "input": 163,
+      "expected": "CLXIII",
+      "actual": "CLXIII",
+      "passed": true
+    },
+    {
+      "name": "166_is_clxvi",
+      "input": 166,
+      "expected": "CLXVI",
+      "actual": "CLXVI",
+      "passed": true
+    },
+    {
+      "name": "402_is_cdii",
+      "input": 402,
+      "expected": "CDII",
+      "actual": "CDII",
+      "passed": true
+    },
+    {
+      "name": "575_is_dlxxv",
+      "input": 575,
+      "expected": "DLXXV",
+      "actual": "DLXXV",
+      "passed": true
+    },
+    {
+      "name": "666_is_dclxvi",
+      "input": 666,
+      "expected": "DCLXVI",
+      "actual": "DCLXVI",
+      "passed": true
+    },
+    {
+      "name": "911_is_cmxi",
+      "input": 911,
+      "expected": "CMXI",
+      "actual": "CMXI",
+      "passed": true
+    },
+    {
+      "name": "1024_is_mxxiv",
+      "input": 1024,
+      "expected": "MXXIV",
+      "actual": "MXXIV",
+      "passed": true
+    },
+    {
+      "name": "1666_is_mdclxvi",
+      "input": 1666,
+      "expected": "MDCLXVI",
+      "actual": "MDCLXVI",
+      "passed": true
+    },
+    {
+      "name": "3000_is_mmm",
+      "input": 3000,
+      "expected": "MMM",
+      "actual": "MMM",
+      "passed": true
+    },
+    {
+      "name": "3001_is_mmmi",
+      "input": 3001,
+      "expected": "MMMI",
+      "actual": "MMMI",
+      "passed": true
+    },
+    {
+      "name": "3888_is_mmmdccclxxxviii",
+      "input": 3888,
+      "expected": "MMMDCCCLXXXVIII",
+      "actual": "MMMDCCCLXXXVIII",
+      "passed": true
+    },
+    {
+      "name": "3999_is_mmmcmxcix",
+      "input": 3999,
+      "expected": "MMMCMXCIX",
+      "actual": "MMMCMXCIX",
+      "passed": true
+    }
+  ]
+}
