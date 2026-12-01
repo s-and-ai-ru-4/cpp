@@ -1,0 +1,12 @@
+{
+  "task": "R20-T050",
+  "exercise": "darts",
+  "executed_test_cases": 13,
+  "expected_test_cases": 13,
+  "metadata_test_cases": 13,
+  "reference_probe_cases": 13,
+  "all_reference_results_match": true,
+  "learner_solution_modified": false,
+  "test_exit_status": 0,
+  "result": "PASS"
+}

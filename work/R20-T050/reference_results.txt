@@ -1,0 +1,13 @@
+missed_target	0
+on_the_outer_circle	1
+on_the_middle_circle	5
+on_the_inner_circle	10
+exactly_on_centre	10
+near_the_centre	10
+just_within_the_inner_circle	10
+just_outside_the_inner_circle	5
+just_within_the_middle_circle	5
+just_outside_the_middle_circle	1
+just_within_the_outer_circle	1
+just_outside_the_outer_circle	0
+asymmetric_position_between_the_inner_and_middle_circles	5

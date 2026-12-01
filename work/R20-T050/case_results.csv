@@ -1,0 +1,14 @@
+case,x,y,expected,actual,status
+missed_target,-9,9,0,0,PASS
+on_the_outer_circle,0,10,1,1,PASS
+on_the_middle_circle,-5,0,5,5,PASS
+on_the_inner_circle,0,-1,10,10,PASS
+exactly_on_centre,0,0,10,10,PASS
+near_the_centre,-0.1,-0.1,10,10,PASS
+just_within_the_inner_circle,0.7,0.7,10,10,PASS
+just_outside_the_inner_circle,0.8,-0.8,5,5,PASS
+just_within_the_middle_circle,-3.5,3.5,5,5,PASS
+just_outside_the_middle_circle,-3.6,-3.6,1,1,PASS
+just_within_the_outer_circle,-7.0,7.0,1,1,PASS
+just_outside_the_outer_circle,7.1,-7.1,0,0,PASS
+asymmetric_position_between_the_inner_and_middle_circles,0.5,-4,5,5,PASS
