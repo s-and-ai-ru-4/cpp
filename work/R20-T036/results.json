@@ -1,0 +1,82 @@
+{
+  "task": "R20-T036",
+  "exercise": "exercises/practice/clock",
+  "named_cases": [
+    "time_tests",
+    "add_tests",
+    "equal_tests"
+  ],
+  "config_resolved": {
+    "solution": [
+      "clock.cpp",
+      "clock.h"
+    ],
+    "test": [
+      "clock_test.cpp"
+    ],
+    "example": [
+      ".meta/example.cpp",
+      ".meta/example.h"
+    ]
+  },
+  "learner_stub": {
+    "unsolved": true,
+    "build_exit_code": 2
+  },
+  "hints": {
+    "path": "exercises/practice/clock/.docs/hints.md",
+    "verified": true
+  },
+  "tool_versions": {
+    "python": "3.14.6 (v3.14.6:c63aec69bd5, Jun 10 2026, 08:07:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "cmake": "cmake version 4.5.1",
+    "cxx": "Apple clang version 21.0.0 (clang-2100.1.1.101)"
+  },
+  "reference_approach": {
+    "representation": "Normalized (hour_, minute_) pair (8 bytes, conditional clean())",
+    "executed_cases": 3,
+    "assertions_passed": 50,
+    "assertions_failed": 0,
+    "cases": [
+      {
+        "name": "time_tests",
+        "passed": true,
+        "assertions": 19
+      },
+      {
+        "name": "add_tests",
+        "passed": true,
+        "assertions": 16
+      },
+      {
+        "name": "equal_tests",
+        "passed": true,
+        "assertions": 15
+      }
+    ]
+  },
+  "alternative_approach": {
+    "representation": "Single minutes_since_midnight_ int in [0, 1439] (4 bytes, modulo normalization)",
+    "executed_cases": 3,
+    "assertions_passed": 50,
+    "assertions_failed": 0,
+    "cases": [
+      {
+        "name": "time_tests",
+        "passed": true,
+        "assertions": 19
+      },
+      {
+        "name": "add_tests",
+        "passed": true,
+        "assertions": 16
+      },
+      {
+        "name": "equal_tests",
+        "passed": true,
+        "assertions": 15
+      }
+    ]
+  },
+  "both_approaches_agree": true
+}
